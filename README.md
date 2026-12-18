@@ -2,6 +2,8 @@
 
 > Aplicação desktop em Python/Tkinter para gerar senhas aleatórias de 12 a 18 caracteres e copiá-las para a área de transferência.
 
+**Data de desenvolvimento registrada: 17/08/2025.** Data extraída do timestamp de modificação do fonte recuperado do arquivo histórico; seu conteúdo corresponde ao fonte publicado, desconsiderando quebras de linha. Não equivale à data de criação do repositório.
+
 ## Sobre o projeto
 
 Este repositório contém um utilitário desktop simples para criação de senhas com combinação obrigatória de letras maiúsculas, letras minúsculas, números e caracteres especiais.
